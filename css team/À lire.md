@@ -86,7 +86,29 @@ L'équipe HTML pourra vous aider à identifier l'origine du problème.
 
 ---
 
-## 🤝 06 — COMMUNICATION ENTRE LES ÉQUIPES
+## 📤 06 — LIVRAISON ET TRANSMISSION DU TRAVAIL
+
+Une fois l'intégration CSS terminée, l'ensemble des fichiers doit être transmis à l'équipe HTML pour vérification.
+
+**La procédure à suivre est la suivante :**
+
+1. **Finalisation CSS** — Terminez l'intégration CSS et vérifiez que tous les fichiers nécessaires sont présents.
+2. **Transmission HTML** — Transmettez l'ensemble des fichiers CSS à l'équipe HTML.
+3. **Vérification et tests** — L'équipe HTML procèdera à la vérification du code, aux tests d'intégration et au contrôle du bon fonctionnement du site.
+4. **Validation** — Une fois les vérifications terminées et les éventuelles corrections effectuées, le travail sera transmis au responsable du dépôt GitHub.
+5. **Publication GitHub** — Kouassi Jean, responsable du dépôt GitHub, se chargera de mettre à jour le dépôt du projet avec les fichiers CSS validés.
+
+<blockquote>
+  **⚠️ IMPORTANT**
+
+  Ne procédez pas vous-mêmes à la publication des fichiers CSS sur le dépôt GitHub principal.
+
+  Toute mise à jour doit obligatoirement passer par l'équipe HTML pour vérification, puis par le responsable du dépôt GitHub pour publication.
+</blockquote>
+
+---
+
+## 🤝 07 — COMMUNICATION ENTRE LES ÉQUIPES
 
 Le développement du site repose sur une collaboration entre les équipes HTML, CSS et JavaScript.
 
@@ -96,6 +118,7 @@ Pour éviter les conflits et préserver le travail de chacun :
 - Signalez les éventuelles erreurs rencontrées.
 - Communiquez les problèmes liés aux ressources ou aux pages.
 - Respectez le travail déjà effectué par les autres membres.
+- Respectez la procédure de transmission et de validation avant toute publication.
 
 **Toute modification du code HTML actuel nécessite l'accord préalable de l'équipe HTML.**
 
