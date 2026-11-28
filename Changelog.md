@@ -28,7 +28,7 @@
 - **Vérification HTML** — Vérification et mise au propre du code HTML.
 - **Publication GitHub** — Mise en ligne du code HTML finalisé sur le dépôt GitHub du projet.
 - **Transmission du projet** — Envoi du code à l'équipe CSS pour le lancement de l'intégration visuelle.
-
+- **Mise à jour du changelog** 
 ---
 
 ## 📝 PROCHAINES ÉTAPES — TÂCHES À EFFECTUER
