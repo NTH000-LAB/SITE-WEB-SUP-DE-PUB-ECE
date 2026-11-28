@@ -21,7 +21,7 @@
 
 ## 🗓️ 28/11/2026 — Finalisation et publication du HTML
 
-![Version](https://img.shields.io/badge/VERSION-0.2.0-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/VERSION-0.1.1-blue?style=for-the-badge)
 ![Statut](https://img.shields.io/badge/HTML-TERMINÉ-success?style=for-the-badge)
 
 - **Développement HTML** — Finalisation complète de la structure HTML des pages du site GOODMOOD.
