@@ -47,9 +47,25 @@
 
 ---
 
+## 🗓️ 08/12/2026 — Finalisation du projet
+
+![Version](https://img.shields.io/badge/VERSION-1.0.0-blue?style=for-the-badge)
+![Statut](https://img.shields.io/badge/STATUT-EN%20LIGNE-success?style=for-the-badge)
+
+- **Finalisation du projet** — Clôture du développement du site GOODMOOD et mise en cohérence de l'ensemble des pages.
+- **Dossier `src`** — Création du dossier `src` regroupant tous les fichiers du projet (pages HTML, feuilles de style CSS et images).
+- **Navigation** — Ajout de l'indicateur de page active dans le menu de chaque page.
+- **Suppression du JavaScript** — Retrait des parties JavaScript, faute de moyens et de connaissances. Le site repose désormais uniquement sur HTML et CSS.
+- **Test en local** — Vérification du bon fonctionnement du site en local, depuis le fichier `home.html`.
+- **Mise en ligne** — Publication du site web.
+- **Documentation** — Mise à niveau du `README` (section d'installation en local, retrait de JavaScript) et du changelog.
+- **Vérification finale** — Contrôle global du site en vue de la présentation du 09/12/2026.
+
+---
+
 ## 📝 PROCHAINES ÉTAPES — TÂCHES À EFFECTUER
 
-Les prochaines étapes prévues dans le développement du projet GOODMOOD :
+État d'avancement du projet GOODMOOD :
 
 - [x] **Développement HTML** — Finalisation de la structure HTML des pages.
 - [x] **Vérification HTML** — Relecture et mise au propre du code.
@@ -57,14 +73,17 @@ Les prochaines étapes prévues dans le développement du projet GOODMOOD :
 - [x] **Organisation CSS TEAM** — Création du dossier dédié à l'équipe CSS.
 - [x] **Documentation CSS** — Rédaction du guide `À lire.md`.
 - [x] **Ajustements HTML** — Corrections de la page d'accueil en fonction des besoins de l'équipe CSS.
-- [ ] **Développement CSS** — Finalisation de l'intégration CSS et mise en forme des différentes pages.
-- [ ] **Vérification du site** — Contrôle global du rendu et correction des éventuels problèmes d'affichage.
-- [ ] **Développement JavaScript** — Intégration des fonctionnalités interactives du site.
-- [ ] **Validation du projet** — Présentation du site à l'équipe Sup de Pub pour validation finale.
+- [x] **Développement CSS** — Finalisation de l'intégration CSS et mise en forme des différentes pages.
+- [x] **Vérification du site** — Test en local et contrôle global du rendu.
+- [x] **Mise en ligne** — Publication du site web.
+- [x] **Documentation** — Mise à niveau du `README` et du changelog.
+- [ ] **Validation du projet** — Présentation du site à l'équipe Sup de Pub le 09/12/2026.
+
+> ℹ️ L'étape « Développement JavaScript » a été abandonnée (faute de moyens et de connaissances) et retirée du périmètre du projet.
 
 ---
 
 <p align="center">
   <strong>Maintenu par Kouassi Jean</strong><br>
-  <sub>DERNIÈRE MISE À JOUR · 02/12/2026</sub>
+  <sub>DERNIÈRE MISE À JOUR · 08/12/2026</sub>
 </p>
