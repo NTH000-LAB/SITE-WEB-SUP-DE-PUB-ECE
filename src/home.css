@@ -1,1 +1,242 @@
+body {
+    background-color: #FFF9F1;
+    color: #4D5532;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Bandeau supérieur */
+
+header {
+    background-color: #E5A1B5;
+    color: #4D5532;
+    text-align: center;
+    padding: 8px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+header p {
+    margin: 0;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #FFF9F1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo h1 {
+    color: #E5A1B5;
+    font-size: 32px;
+    margin: 0;
+}
+
+.logo p {
+    color: #4D5532;
+    font-size: 10px;
+    font-weight: bold;
+    margin: 3px 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    padding: 0;
+}
+
+nav a {
+    color: #4D5532;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #E5A1B5;
+}
+
+/* Page active */
+
+nav a[aria-current="page"] {
+    color: #E5A1B5;
+    border-bottom: 3px solid #E5A1B5;
+    padding-bottom: 5px;
+}
+
+/* Grande section d'accueil */
+
+#accueil {
+    background-color: #4D5532;
+    color: #FFF9F1;
+    text-align: center;
+    padding: 45px 40px;
+}
+
+.surtitre {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#accueil h2 {
+    color: #E5A1B5;
+    font-size: 38px;
+    margin: 20px auto;
+}
+
+.description {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 650px;
+    margin: 0 auto 20px auto;
+}
+
+/* Boutons */
+
+.boutons {
+    margin: 25px;
+}
+
+.boutons a {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 15px 22px;
+    border-radius: 30px;
+    margin: 5px;
+}
+
+.bouton-rose {
+    background-color: #E5A1B5;
+    color: #4D5532;
+}
+
+.bouton-creme {
+    background-color: #FFF9F1;
+    color: #4D5532;
+}
+
+.boutons a:hover {
+    background-color: #FFFFFF;
+}
+
+/* Photo principale */
+
+.photo-accueil {
+    position: relative;
+    width: 85%;
+    margin: 25px auto 0 auto;
+}
+
+.photo-accueil img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.sticker {
+    background-color: #E5A1B5;
+    color: #4D5532;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: -25px;
+    bottom: -20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Présentation */
+
+#presentation {
+    background-color: #FFF9F1;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.surtitre-presentation {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#presentation h2 {
+    color: #E5A1B5;
+    font-size: 30px;
+    margin: 15px;
+}
+
+#presentation p {
+    line-height: 1.6;
+}
+
+/* Pied de page */
+
+footer {
+    background-color: #FFF9F1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+footer h2 {
+    color: #E5A1B5;
+    font-size: 25px;
+}
+
+footer p {
+    color: #4D5532;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Adaptation aux petits écrans */
+
+@media screen and (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    #accueil {
+        padding: 30px 15px;
+    }
+
+    #accueil h2 {
+        font-size: 27px;
+    }
+
+    .photo-accueil {
+        width: 90%;
+    }
+
+    .photo-accueil img {
+        height: 200px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
 
