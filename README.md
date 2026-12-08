@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="assets/logo.png" width="240" alt="GOODMOOD">
 
@@ -66,6 +65,19 @@ Les outils et technologies mobilisés dans le cadre du projet :
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/Framer-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer">
 </p>
+
+## 💻 Installation en local
+
+Le site est entièrement statique : aucune installation ni serveur n'est nécessaire, un simple navigateur suffit.
+
+1. **Ouvrir le dossier `src`** du dépôt.
+2. **Télécharger tous les fichiers** qu'il contient (pages `.html`, feuilles de style `.css` et images).
+3. **Les placer ensemble dans un même dossier** sur votre ordinateur, par exemple `GOODMOOD/`.
+4. **Ouvrir le fichier `home.html`** dans votre navigateur (double-clic, ou clic droit › *Ouvrir avec*) pour découvrir le site.
+
+> **Important :** tous les fichiers doivent rester dans le même dossier. Si une image ou un style ne s'affiche pas, vérifiez que les fichiers `.html`, `.css` et les images sont bien au même endroit.
+
+La navigation entre les pages (Accueil, Notre histoire, Le menu, Nos engagements, Contact) fonctionne ensuite directement depuis le menu du site.
 
 ## 👥 L'équipe
 
